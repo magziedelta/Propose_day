@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propose Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="screen2" class="screen active">
+  <h1>Select Your Name</h1>
+
+  <select id="choice">
+    <option>Pariss</option>
+    <option>Sky</option>
+    <option>Tani triss</option>
+  </select>
+
+  <button onclick="submitChoice()">Submit</button>
+
+  <p id="message"></p>
+  <button id="retry" onclick="resetSelect()" class="hidden">Select Again</button>
+</div>
+
+<div id="screen3" class="screen">
+  <h1 id="proposalText"></h1>
+  <div class="buttons">
+    <button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+    <button id="noBtn" onclick="noClicked()">No</button>
+  </div>
+</div>
+
+<div id="screen4" class="screen">
+  <h1 id="finalText"></h1>
+  <div class="rose">🌹</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
